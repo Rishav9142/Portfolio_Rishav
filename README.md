@@ -1,20 +1,71 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Rishav Kumar — Portfolio
 
-# Run and deploy your AI Studio app
+A personal portfolio presenting Rishav Kumar's background, skills, experience, projects, and research. Built as a responsive single-page React application with animated sections, smooth scrolling, and an in-page resume viewer.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/498ab1b6-b01a-411f-a9fa-e59b7ff78443
+- Introductory hero with links to GitHub, LinkedIn, and email
+- About section with selected career and project highlights
+- Filterable skills, education, and experience sections
+- Project and achievement cards
+- Resume preview and download
+- Motion-powered transitions and smooth scrolling
 
-## Run Locally
+## Tech stack
 
-**Prerequisites:**  Node.js
+- React 19 and TypeScript
+- Vite 8
+- Tailwind CSS 4
+- Motion
+- Lenis
+- Lucide React
 
+## Getting started
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Prerequisites
+
+- Node.js compatible with Vite 8
+- npm
+
+### Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+## Available scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the Vite development server on port 3000 |
+| `npm run build` | Create a production build in `dist/` |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run the TypeScript compiler without emitting files |
+
+## Project structure
+
+```text
+public/
+  assets/                  Resume PDF served by the site
+  favicon.svg
+  site.webmanifest
+src/
+  components/              Portfolio sections and UI components
+  data/portfolioData.ts    Portfolio content, links, skills, and experience
+  App.tsx                  Page composition and resume modal state
+  index.css                Global styles
+  main.tsx                 Application entry point
+```
+
+## Updating portfolio content
+
+- Edit `src/data/portfolioData.ts` to update the skills, education, experience, project cards, achievements, statistics, and social links.
+- Replace `public/assets/Rishav_Kumar_Resume.pdf` to update the resume used by the site's download and preview controls.
+- Update the page title and metadata in `index.html` when changing the portfolio identity or description.
+
+## Production build
+
+Run `npm run build` to generate the static site in `dist/`. Deploy that directory to any static hosting provider. To test the generated build locally, run `npm run preview`.
