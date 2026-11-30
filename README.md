@@ -1,6 +1,6 @@
-# Rishav Kumar — Portfolio
+# Rishav's Portfolio
 
-A personal portfolio presenting Rishav Kumar's background, skills, experience, projects, and research. Built as a responsive single-page React application with animated sections, smooth scrolling, and an in-page resume viewer.
+A personal portfolio presenting my background, skills, experience, projects, and research. Built as a responsive single-page React application with animated sections, smooth scrolling, and an in-page resume viewer.
 
 ## Features
 
